@@ -1,6 +1,3 @@
-
-## DeepWall 2.0 Migration Guide
-
 - Removed `DeepWallNotifierHub`
 - Added new event handling method for easier usage
 
